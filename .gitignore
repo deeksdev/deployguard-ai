@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+
+*.log
+*error*.txt
+
+backend/target/
+frontend/node_modules/
+frontend/dist/
+
+*.zip
